@@ -1,16 +1,27 @@
-## Hi there 👋
+# LEMOUOBENG FOGANG FRANCKY LEVIS
 
-<!--
-**lemouobeng/lemouobeng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Informaticien | Développeur web | Administrateur WordPress**
 
-Here are some ideas to get you started:
+📍 Douala, Cameroun
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## À propos de moi
+
+Professionnel de l'informatique, j'interviens dans la création, l'administration et la maintenance de sites Internet, ainsi que dans la gestion des systèmes informatiques et l'assistance technique.
+
+## Compétences techniques
+
+- Création et administration de sites WordPress
+- Développement web
+- Gestion des noms de domaine et hébergements web
+- Maintenance informatique
+- Administration des réseaux informatiques
+- Assistance technique aux utilisateurs
+
+## Portfolio de réalisations
+
+Cette rubrique présente les différents sites Internet que j'ai réalisés au cours de mon parcours professionnel.
+
+## Technologies utilisées
+
+WordPress | HTML | CSS | JavaScript | Git | GitHub
+
